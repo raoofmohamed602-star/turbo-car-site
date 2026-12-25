@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071a2b" />
+    <title>Turbo Car | غسيل وتغيير زيت السيارات</title>
+    <meta name="description" content="Turbo Car لخدمات غسيل وتلميع وتنظيف وتغيير زيت السيارات والموتوسيكلات أمام مستشفى الزيتون التخصصي بالأميرية." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <a class="brand" href="#top" aria-label="Turbo Car الرئيسية">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M8 21.5l3-9h18l3 9M7 21.5h26v8H7zM12 29.5v3M28 29.5v3M11.5 21.5l2-6h13l2 6M11 21.5h18" /></svg>
+        </span>
+        <span><strong>TURBO</strong><small>CAR</small></span>
+      </a>
+      <button class="menu-button" id="menuButton" aria-label="فتح القائمة"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav">
+        <a href="#services">الخدمات</a>
+        <a href="#packages">تغيير الزيت</a>
+        <a href="#about">عن Turbo Car</a>
+        <a href="#location">العنوان</a>
+      </nav>
+      <a class="header-button" href="#booking">احجز خدمة</a>
+      <a class="header-whatsapp" href="https://wa.me/201128966063" target="_blank" rel="noopener" aria-label="تواصل واتساب">واتساب</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span></span> عناية كاملة بسيارتك في الأميرية</p>
+          <h1>سيارتك تستحق<br /><em>أنظف عناية.</em></h1>
+          <p class="hero-text">غسيل احترافي وتلميع وتغيير زيت بعناية ودقة تناسب سيارتك.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#booking">احجز الآن <span>←</span></a>
+            <a class="text-button" href="#services">استعرض الخدمات <span>↓</span></a>
+          </div>
+        </div>
+        <div class="hero-feature">
+          <span>01</span>
+          <div>
+            <strong>جودة تلاحظها بعينيك</strong>
+            <small>مواد مميزة ومعدات حديثة</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-bar" aria-label="Service benefits">
+        <div><strong>خدمة سريعة</strong><span>ترجع للطريق في وقت أقل</span></div>
+        <div><strong>مواد عالية الجودة</strong><span>آمنة لكل دهانات السيارات</span></div>
+        <div><strong>فريق محترف</strong><span>خبرة في عناية وتشغيل السيارات</span></div>
+        <div><strong>أسعار واضحة</strong><span>خدمات مناسبة لكل ميزانية</span></div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark"><span></span> خدماتنا</p>
+            <h2>عناية كاملة<br />من الخارج والداخل.</h2>
+          </div>
+          <p>من الغسيل السريع إلى التنظيف الداخلي وتغيير الزيت، نوفر لعربيتك الشكل والأداء الأفضل.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card featured">
+            <div class="service-number">01</div>
+            <div class="service-icon">✦</div>
+            <h3>غسيل خارجي</h3>
+            <p>غسيل يدوي بعناية لطلاء نظيف ولامع من الخارج.</p>
+            <button class="service-details" data-service="exterior" aria-label="عرض تفاصيل غسيل خارجي">←</button>
+          </article>
+          <article class="service-card">
+            <div class="service-number">02</div>
+            <div class="service-icon">◇</div>
+            <h3>تنظيف داخلي</h3>
+            <p>تنظيف وشفط عميق للفرش والسجاد والدواليب والأسطح.</p>
+            <button class="service-details" data-service="interior" aria-label="عرض تفاصيل التنظيف الداخلي">←</button>
+          </article>
+          <article class="service-card">
+            <div class="service-number">03</div>
+            <div class="service-icon">◉</div>
+            <h3>غسيل كامل</h3>
+            <p>تنظيف شامل للسيارة من الداخل والخارج وتجهيز كامل للعربة.</p>
+            <button class="service-details" data-service="detailing" aria-label="عرض تفاصيل التلميع والتفصيل">←</button>
+          </article>
+          <article class="service-card">
+            <div class="service-number">04</div>
+            <div class="service-icon">⚙</div>
+            <h3>تغيير زيت للعربيات والموتوسيكلات</h3>
+            <p>تغيير الزيت والفلتر حسب مواصفات نوع العربية أو الموتوسيكل.</p>
+            <button class="service-details" data-service="oil" aria-label="عرض تفاصيل تغيير الزيت">←</button>
+          </article>
+          <article class="service-card">
+            <div class="service-number">05</div>
+            <div class="service-icon">◆</div>
+            <h3>غسيل كيماوي</h3>
+            <p>تنظيف عميق للفرش والسجاد والديكور بمواد مناسبة، حسب نوع العربية.</p>
+            <button class="service-details" data-service="chemical" aria-label="عرض تفاصيل الغسيل الكيماوي">←</button>
+          </article>
+          <article class="service-card">
+            <div class="service-number">07</div>
+            <div class="service-icon">◆</div>
+            <h3>شمع وحماية طلائي</h3>
+            <p>طبقة حماية ولمعة قوية للطلاء الخارجي.</p>
+            <button class="service-details" data-service="wax" aria-label="عرض تفاصيل الشمع والحماية">←</button>
+          </article>
+          <article class="service-card">
+            <div class="service-number">06</div>
+            <div class="service-icon">◌</div>
+            <h3>تلميع البوليستر</h3>
+            <p>إزالة الخدوش الخفيفة واستعادة بريق الطلاء.</p>
+            <button class="service-details" data-service="polish" aria-label="عرض تفاصيل تلميع البوليستر">←</button>
+          </article>
+          <article class="service-card">
+            <div class="service-number">08</div>
+            <div class="service-icon">▦</div>
+            <h3>تنظيف الجلد</h3>
+            <p>تنظيف وحماية فرش الجلد للحفاظ على نعومته ولونه.</p>
+            <button class="service-details" data-service="leather" aria-label="عرض تفاصيل تنظيف الجلد">←</button>
+          </article>
+          <article class="service-card">
+            <div class="service-number">09</div>
+            <div class="service-icon">≋</div>
+            <h3>تنظيف حجرات المحرك</h3>
+            <p>تنظيف آمن لسطح المحرك وأجزاء حجرته الظاهرة.</p>
+            <button class="service-details" data-service="engine" aria-label="عرض تفاصيل تنظيف حجرة المحرك">←</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="oil-section" id="packages">
+        <div class="oil-image" role="img" aria-label="Professional oil change service"></div>
+        <div class="oil-content">
+          <p class="eyebrow dark"><span></span> عناية بالمحرك</p>
+          <h2>احمي محركك.<br />وعِش كل رحلة بأمان.</h2>
+          <p>تغيير الزيت الدوري يقلل التآكل ويحافظ على أداء المحرك وثبات السيارة.</p>
+          <ul>
+            <li><span>✓</span> استبدال زيت العربيات والموتوسيكلات</li>
+            <li><span>✓</span> استبدال فلتر الزيت</li>
+            <li><span>✓</span> فحص مستويات السوائل</li>
+            <li><span>✓</span> فحص تشخيصي بسيط</li>
+          </ul>
+          <a class="primary-button dark-button" href="#booking">احجز تغيير الزيت <span>←</span></a>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <p class="eyebrow dark"><span></span> ليه Turbo Car</p>
+        <div class="about-grid">
+          <h2>أكثر من غسيل.<br />قيادة أنضف وأفضل.</h2>
+          <div class="about-copy">
+            <p>نهتم بأدق التفاصيل ونقدم خدمة موثوقة علشان سيارتك تحصل على العناية التي تستحقها في كل زيارة.</p>
+            <div class="stats">
+              <div><strong>7 أيام</strong><span>خدمة طوال الأسبوع</span></div>
+              <div><strong>4+</strong><span>خدمات احترافية</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking" id="booking">
+        <div class="booking-copy">
+          <p class="eyebrow"><span></span> جاهزين لخدمتك</p>
+          <h2>اترك عناية<br />سيارتك علينا.</h2>
+          <p>اختار الخدمة، وهنتواصل معاك لتأكيد الحجز.</p>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <label>
+            <span>الاسم</span>
+            <input type="text" name="name" placeholder="اكتب اسمك" required />
+          </label>
+          <label>
+            <span>رقم الهاتف</span>
+            <input type="tel" name="phone" placeholder="اكتب رقم هاتفك" required />
+          </label>
+          <label>
+            <span>الخدمة</span>
+            <select name="service" required>
+              <option value="">اختار الخدمة</option>
+              <option>غسيل خارجي</option>
+              <option>تنظيف داخلي</option>
+              <option>غسيل كامل</option>
+              <option>غسيل كيماوي</option>
+              <option>تغيير زيت للسيارات والموتوسيكلات</option>
+            </select>
+          </label>
+          <button class="primary-button" type="submit">إرسال طلب الحجز <span>←</span></button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </section>
+
+      <section class="location" id="location">
+        <div class="location-map">
+          <iframe title="Al-Zaitoun Specialized Hospital map" src="https://www.google.com/maps?q=Al-Zaitoun+Specialized+Hospital+Cairo&output=embed" loading="lazy"></iframe>
+        </div>
+        <div class="location-info">
+          <p class="eyebrow dark"><span></span> عنواننا</p>
+          <h2>الأميرية</h2>
+          <p>أمام مستشفى الزيتون التخصصي<br />الأميرية، القاهرة</p>
+          <a class="outline-button" href="https://maps.google.com/?q=مستشفى+الزيتون+التخصصي" target="_blank" rel="noopener">افتح في خرائط جوجل <span>↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M8 21.5l3-9h18l3 9M7 21.5h26v8H7zM12 29.5v3M28 29.5v3M11.5 21.5l2-6h13l2 6M11 21.5h18" /></svg>
+        </span>
+        <span><strong>TURBO</strong><small>CAR</small></span>
+      </a>
+      <p>عناية احترافية للسيارات في الأميرية.</p>
+      <a href="#top">للأعلى ↑</a>
+    </footer>
+
+    <a class="floating-whatsapp" href="https://wa.me/201128966063" target="_blank" rel="noopener" aria-label="تواصل مع Turbo Car عبر واتساب">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.6A8.4 8.4 0 0 1 8 18l-4 1 1.2-3.8A8.4 8.4 0 1 1 20 11.6Z"></path><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .5.4l.8 1.9c.1.3 0 .5-.2.7l-.6.7c-.2.2-.1.4 0 .6.7 1.2 1.6 2.1 2.8 2.8.2.1.4.2.6-.1l.8-1c.2-.2.4-.2.7-.1l1.8.9c.3.1.4.3.4.5 0 .3-.1 1.2-.7 1.7-.6.5-1.4.8-2.3.6-1.8-.4-4-1.6-5.6-3.2-1.5-1.6-2.5-3.5-2.7-5.1-.1-.7.1-1.3.2-1.7Z"></path></svg>
+    </a>
+
+    <div class="service-modal" id="serviceModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" data-close-modal aria-label="إغلاق">×</button>
+        <img id="modalImage" src="" alt="" />
+        <div class="modal-content">
+          <p class="eyebrow dark"><span></span> تفاصيل الخدمة</p>
+          <h2 id="modalTitle"></h2>
+          <p id="modalDescription"></p>
+          <div class="modal-price">
+            <span>السعر يبدأ من</span>
+            <strong id="modalPrice"></strong>
+          </div>
+          <button class="primary-button" id="modalBookButton">احجز هذه الخدمة <span>←</span></button>
+        </div>
+      </article>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

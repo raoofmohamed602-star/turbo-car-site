@@ -1,2 +1,5 @@
-# turbo-car-site
-Public website for Turbo Car car wash and oil change services in Al-Amiriya, Cairo
+# Turbo Car
+
+موقع عربي لخدمات Turbo Car لغسيل السيارات وتغيير الزيت في الأميرية، القاهرة.
+
+الموقع ثابت (HTML/CSS/JavaScript) ويُنشر تلقائيًا على GitHub Pages عند تحديث الفرع `main`.
