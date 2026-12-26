@@ -57,25 +57,25 @@ const services = {
   wax: {
     title: "شمع وحماية الطلاء",
     description: "تطبيق شمع أو طبقة حماية لامعة تساعد على تقليل تأثير الغبار والماء وتحافظ على لون الطلاء.",
-    price: "يحدد بعد معاينة السيارة",
+    price: "500 ج.م",
     image: "images/turbo-car-work.jpg"
   },
   polish: {
     title: "تلميع البوليستر",
     description: "إزالة الخدوش السطحية البسيطة واستعادة اللمعان والعمق في دهان السيارة مع تشطيب احترافي.",
-    price: "يحدد بعد معاينة السيارة",
+    price: "700 ج.م",
     image: "images/turbo-car-work.jpg"
   },
   leather: {
     title: "تنظيف الجلد",
     description: "تنظيف المقاعد الجلدية بمواد مناسبة، إزالة الأوساخ وحماية الجلد من الجفاف والتشقق.",
-    price: "يحدد بعد معاينة السيارة",
+    price: "400 ج.م",
     image: "images/turbo-car-front.jpg"
   },
   engine: {
     title: "تنظيف حجرة المحرك",
     description: "تنظيف ظاهر وآمن لحجرة المحرك لإزالة الغبار والأوساخ مع تجنب ملامسة أجزاء حساسة مباشرة.",
-    price: "يحدد بعد معاينة السيارة",
+    price: "250 ج.م",
     image: "images/turbo-car-work.jpg"
   }
 };
@@ -105,7 +105,7 @@ function closeServiceModal() {
   document.body.style.overflow = "";
 }
 
-document.querySelectorAll(".service-details").forEach((button) => {
+document.querySelectorAll(".service-details, .service-photo").forEach((button) => {
   button.addEventListener("click", () => openServiceModal(button.dataset.service));
 });
 
